@@ -1,5 +1,16 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- `codecheck.yml`, the metadata and output list for CODECHECK certificate 2026-039.
+
+### Fixed
+
+- `make reproduce` with two models over three or more folds trained them and then stopped,
+  because the Friedman ranking needs three models. The ranking is now skipped below three.
+
 ## [1.5.1] - 2026-11-26
 
 ### Added

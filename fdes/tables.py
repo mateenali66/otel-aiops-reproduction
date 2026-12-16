@@ -92,7 +92,7 @@ def build_tables(results_dir: Path, tables_dir: Path, artifact_code_dir: Path | 
     # Friedman ranking (article Section V, results/significance/friedman_ranking.csv):
     # reuse the artifact's own script when the run has enough folds and models.
     n_folds, n_models = mr["fold"].nunique(), mr["model"].nunique()
-    if artifact_code_dir is not None and n_folds >= 3 and n_models >= 2 and fu.exists():
+    if artifact_code_dir is not None and n_folds >= 3 and n_models >= 3 and fu.exists():
         import sys
         sys.path.insert(0, str(Path(artifact_code_dir) / "analysis"))
         from significance_tests import run_significance_tests  # noqa: E402
@@ -102,6 +102,6 @@ def build_tables(results_dir: Path, tables_dir: Path, artifact_code_dir: Path | 
         manifest["written"].append("friedman_ranking.csv")
     else:
         manifest["skipped"].append(
-            f"friedman_ranking.csv (needs >= 3 folds, >= 2 models and fusion results; run has "
+            f"friedman_ranking.csv (needs >= 3 folds, >= 3 models and fusion results; run has "
             f"{n_folds} fold(s), {n_models} model(s))")
     return manifest
