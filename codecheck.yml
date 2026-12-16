@@ -1,0 +1,25 @@
+---
+version: https://codecheck.org.uk/spec/config/1.0/
+manifest:
+  - file: out/paper/paper_report.txt
+    comment: Cell-by-cell comparison with the printed Tables 4 to 16
+  - file: out/paper/tables/table4.csv
+    comment: Table 4, detection results per model and signal
+  - file: out/paper/tables/table5.csv
+    comment: Table 5, late fusion results
+  - file: out/paper/tables/table16.csv
+    comment: Table 16, results on external datasets
+  - file: out/paper/figures/fig2_single_signal_f1.pdf
+    comment: Figure 2, F1 score per model and signal
+  - file: out/paper/figures/fig3_single_signal_aucroc.pdf
+    comment: Figure 3, AUC-ROC per model and signal
+  - file: out/full/tables/table4_single_signal.csv
+    comment: Table 4 rows for the two retrained classical models
+  - file: out/full/verify_report.txt
+    comment: Comparison of the retrained results with the archived results
+paper:
+  title: "Evaluating ML-Based Anomaly Detection on Unified OpenTelemetry Telemetry: An Empirical Study Across Traces, Metrics, and Logs"
+  authors:
+    - name: Mateen Ali Anjum
+      ORCID: 0009-0001-7231-8515
+  reference: https://doi.org/10.1109/ACCESS.2026.3705430
