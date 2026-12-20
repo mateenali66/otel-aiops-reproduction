@@ -17,6 +17,10 @@ manifest:
     comment: Table 4 rows for the two retrained classical models
   - file: out/full/verify_report.txt
     comment: Comparison of the retrained results with the archived results
+  - file: out/smoke/tables/table4_single_signal.csv
+    comment: Smoke run, logs fold 1, two classical models at the published budget and DAGMM at a reduced budget
+  - file: out/smoke/verify_report.txt
+    comment: Smoke run compared with expected/, classical rows numerically, DAGMM for finite metrics only
 paper:
   title: "Evaluating ML-Based Anomaly Detection on Unified OpenTelemetry Telemetry: An Empirical Study Across Traces, Metrics, and Logs"
   authors:
